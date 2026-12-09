@@ -704,8 +704,8 @@ MediaLab Prado (Más información)
 * **Evento**: : VIII Conferencia Latino-Americana de Software Libre
 * **Fecha**:  20/Oct/2011 
 * **Lugar**: Parque Tecnológico Itaipu, Foz do Iguaçu, Brasil.
-* [Transparencias (PDF)](http://www.iearobotics.com/downloads/2011-10-20-Latinoware-robots-libres-e-imprimibles/2011-10-20-Latinoware-Robots-libres-imprimibles.pdf)
-* [Más información](http://www.iearobotics.com/wiki/index.php?title=2011-10-20:Latinoware:Robots_Libres_e_imprimibles)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/downloads/2011-10-20-Latinoware-robots-libres-e-imprimibles/2011-10-20-Latinoware-Robots-libres-imprimibles.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/wiki/2011-10-20_Latinoware_Robots_Libres_e_imprimibles.html)
 </details>
 
 <details markdown="block">
@@ -1819,8 +1819,8 @@ Así, en un primer momento se planteó la posibilidad de usar ARM, sin embargo, 
 </summary>
 * **Fecha**:  21/Nov/2008 
 * **Lugar**: Escuela Politécnica Superior. Universidad Autónoma de Madrid
-* [Transparencias (PDF)](http://www.iearobotics.com/downloads/2008-11-08-Tesis-Juan/tesis-JGG-transparencias.pdf)
-* [Más información](http://www.iearobotics.com/wiki/index.php?title=Juan_Gonzalez:Tesis)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/downloads/2008-11-08-Tesis-Juan/tesis-JGG-transparencias.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/wiki/Juan_Gonzalez_Tesis.html)
 </details>
 
 <details markdown="block">
@@ -1828,8 +1828,8 @@ Así, en un primer momento se planteó la posibilidad de usar ARM, sin embargo, 
 </summary>
 * **Fecha**:  08/Octubre/2008 
 * **Lugar**: Escuela Politécnica Superior. UAM
-* [Transparencias (PDF)](http://www.iearobotics.com/downloads/2008-10-08-uam-seminario-tesis/2008-10-08-UAM-seminario-tesis.pdf)
-* [Más información](http://www.iearobotics.com/wiki/index.php?title=2008-10-08:EPS:Rob%C3%B3tica_Modular_y_Locomoci%C3%B3n:Aplicaci%C3%B3n_a_Robots_%C3%81podos%22)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/downloads/2008-10-08-uam-seminario-tesis/2008-10-08-UAM-seminario-tesis.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/wiki/2008-10-08_EPS_Robótica_Modular_y_Locomoción_Aplicación_a_Robots_Ápodos.html)
 </details>
 
 <details markdown="block">
@@ -1838,8 +1838,8 @@ Así, en un primer momento se planteó la posibilidad de usar ARM, sin embargo, 
 * **Evento**: HISPABOT 2004.
 * **Fecha**:  29/Abril/2004 
 * **Lugar**:  Escuela Politécnica. Universidad de Alcalá (UAH).
-* [Transparencias (PDF)](http://www.iearobotics.com/personal/juan/conferencias/conf14/download/hispabot-04-cube-revolutions.pdf)
-* [Más información](http://www.iearobotics.com/personal/juan/conferencias/conf14/index.html)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf14/download/hispabot-04-cube-revolutions.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf14/index.html)
 </details>
 
 <details markdown="block">
@@ -1848,8 +1848,8 @@ Así, en un primer momento se planteó la posibilidad de usar ARM, sin embargo, 
 * **Evento**: Trabajo de Iniciación a la investigación
 * **Fecha**:  18/Junio/2003 
 * **Lugar**: Escuela Politécnica Superior. UAM
-* [Transparencias (PDF)](http://www.iearobotics.com/personal/juan/doctorado/cube-reloaded/download/tea-presentacion.pdf)
-* [Más información](http://www.iearobotics.com/personal/juan/doctorado/tea/tea.html)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/personal/juan/doctorado/cube-reloaded/download/tea-presentacion.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/personal/juan/doctorado/tea/tea.html)
 </details>
 
 <details markdown="block">
@@ -1858,7 +1858,7 @@ Así, en un primer momento se planteó la posibilidad de usar ARM, sin embargo, 
 * **Evento**: Lectura del proyecto fin de carrera
 * **Fecha**: 4/Mayo/2001 
 * **Lugar**: ETSI Telecomunicación. UPM. Madrid 
-* [Más información](http://www.iearobotics.com/personal/juan/proyectos/cube-2.0/cube.html)
+* [Más información](https://obijuan.github.io/iearobotics-site/personal/juan/proyectos/cube-2.0/cube.html)
 </details>
 
 <details markdown="block">
