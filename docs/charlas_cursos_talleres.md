@@ -1313,8 +1313,8 @@ Así, en un primer momento se planteó la posibilidad de usar ARM, sin embargo, 
 * **Evento**: 8º Workshop Robocity 2030. Robots de exteriores.
 * **Fecha**:  02/Diciembre/2010 
 * **Lugar**: Centro de robótica y Automática CSIC-UPM. Arganda de Duero. Madrid
-* [Transparencias (PDF)](http://www.iearobotics.com/downloads/2010-12-02-RoboCity-exteriores/Robocity-2030-snake-USAR-slides.pdf)
-* [Más información](http://www.iearobotics.com/wiki/index.php?title=Paper:2010-RoboCity-8-workshop-robots-exteriores)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/downloads/2010-12-02-RoboCity-exteriores/Robocity-2030-snake-USAR-slides.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/wiki/Paper_2010-RoboCity-8-workshop-robots-exteriores.html)
 </details>
 
 <details markdown="block">
@@ -1323,8 +1323,8 @@ Así, en un primer momento se planteó la posibilidad de usar ARM, sin embargo, 
 * **Evento**: V Jornadas de Computación Reconfigurable y Aplicaciones. JCRA 2005. Dentro del Primer Congreso Español de Informática, CEDI 2005.
 * **Fecha**:  13/Sep/2005 
 * **Lugar**: Granada
-* [Transparencias (PDF)](http://www.iearobotics.com/personal/juan/publicaciones/art11/download/pres-cube-revolutions-fpga.pdf)
-* [Más información](http://www.iearobotics.com/personal/juan/publicaciones/art11/index.html)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/personal/juan/publicaciones/art11/download/pres-cube-revolutions-fpga.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/personal/juan/publicaciones/art11/index.html)
 </details>
 
 <details markdown="block">
@@ -1333,8 +1333,8 @@ Así, en un primer momento se planteó la posibilidad de usar ARM, sin embargo, 
 * **Evento**:  I Congreso de Tecnologías de Software Libre
 * **Fecha**:  7/Julio/2005 
 * **Lugar**: Facultad de Informática de A Coruña.
-* [Transparencias (PDF)](http://www.iearobotics.com/personal/juan/publicaciones/art9/pres-skypic.pdf)
-* [Más información](http://www.iearobotics.com/personal/juan/conferencias/conf16/index.html)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/personal/juan/publicaciones/art9/pres-skypic.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf16/index.html)
 </details>
 
 <details markdown="block">
@@ -1343,8 +1343,8 @@ Así, en un primer momento se planteó la posibilidad de usar ARM, sin embargo, 
 * **Evento**: IV Jornadas sobre Computación Reconfigurable y Aplicaciones, JCRA04, UAB
 * **Fecha**:  13/Sep/2004 
 * **Lugar**: Escuela Técnica Superior de Ingenierías. Universidad Autónoma de Barcelona. Barcelona
-* [Transparencias (PDF)](http://www.iearobotics.com/personal/juan/publicaciones/art7/cube-rev.pdf)
-* [Más información](http://www.iearobotics.com/personal/juan/conferencias/conf10/index.html)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/personal/juan/publicaciones/art7/cube-rev.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf10/index.html)
 </details>
 
 <details markdown="block">
@@ -1353,8 +1353,8 @@ Así, en un primer momento se planteó la posibilidad de usar ARM, sin embargo, 
 * **Evento**: IV Jornadas sobre Computación Reconfigurable y Aplicaciones, JCRA04
 * **Fecha**:  13/Sep/2004 
 * **Lugar**: Escuela Técnica Superior de Ingenierías. Universidad Autónoma de Barcelona.
-* [Transparencias (PDF)](http://www.iearobotics.com/personal/juan/publicaciones/art6/pres-ghdl.pdf)
-* [Más información](http://www.iearobotics.com/personal/juan/conferencias/conf11/index.html)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/personal/juan/publicaciones/art6/pres-ghdl.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf11/index.html)
 </details>
 
 <details markdown="block">
@@ -1363,8 +1363,8 @@ Así, en un primer momento se planteó la posibilidad de usar ARM, sin embargo, 
 * **Evento**: I seminario de Hispabot
 * **Fecha**:  Mayo,2003 
 * **Lugar**: Escuela Politécnica Superior. UAH
-* [Transparencias (PDF)](http://www.iearobotics.com/personal/juan/publicaciones/art1/jps-hispabot.pdf)
-* [Más información](http://www.iearobotics.com/personal/juan/publicaciones/art1/index.html)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/personal/juan/publicaciones/art1/jps-hispabot.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/personal/juan/publicaciones/art1/index.html)
 </details>
 
 
@@ -1376,8 +1376,8 @@ Así, en un primer momento se planteó la posibilidad de usar ARM, sin embargo, 
 * **Evento**: AMiRE 2011: 6th International Symposium on Autonomous Minirobots for Research and Edutainment
 * **Fecha**:  23/May/2011 
 * **Lugar**: Cognitive Interaction Technology Center of Excellence. Bielefeld University. Germany 
-* [Transparencias (PDF)](http://www.iearobotics.com/downloads/2011-05-23-amire11/2011-05-23-Amire-miniskybot.pdf)
-* [Más información](http://www.iearobotics.com/wiki/index.php?title=Paper:2011-Amire-Miniskybot)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/downloads/2011-05-23-amire11/2011-05-23-Amire-miniskybot.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/wiki/Paper_2011-Amire-Miniskybot.html)
 </details>
 
 <details markdown="block">
@@ -1386,8 +1386,8 @@ Así, en un primer momento se planteó la posibilidad de usar ARM, sin embargo, 
 * **Evento**: ICRA-2010. Workshop on Modular Robots.
 * **Fecha**:  19/Mayo/2010 
 * **Lugar**: Anchorage, Alaska
-* [Transparencias (PDF)](http://www.iearobotics.com/downloads/2010-05-03-ICRA-Workshop/Paper-ICRA-workshop-2010-snake-USAR.pdf)
-* [Más información](http://www.iearobotics.com/wiki/index.php?title=Paper:ICRA-2010-Workshop-on-modular-robots)  
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/downloads/2010-05-03-ICRA-Workshop/Paper-ICRA-workshop-2010-snake-USAR.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/wiki/Paper_ICRA-2010-Workshop-on-modular-robots.html)  
 </details>
 
 <details markdown="block">
@@ -1396,8 +1396,8 @@ Así, en un primer momento se planteó la posibilidad de usar ARM, sin embargo, 
 * **Evento**: IEEE International Conference on Mechatronics 2009
 * **Fecha**:  17/Abril/2009 
 * **Lugar**: Málaga
-* [Transparencias (PDF)](http://www.iearobotics.com/downloads/slides/ICM09-caterpillar-slides.pdf)
-* [Más información](http://www.iearobotics.com/wiki/index.php?title=Paper:ICM09-caterpillar)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/downloads/slides/ICM09-caterpillar-slides.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/wiki/Paper_ICM09-caterpillar.html)
 </details>
 
 <details markdown="block">
@@ -1406,8 +1406,8 @@ Así, en un primer momento se planteó la posibilidad de usar ARM, sin embargo, 
 * **Evento**: IEEE International Conference on Mechatronics 2009
 * **Fecha**:  17/Abril/2009 
 * **Lugar**: Málaga
-* [Transparencias (PDF)](http://www.iearobotics.com/downloads/papers/ICM09_Passive%20suckers.pdf)
-* [Más información](http://www.iearobotics.com/wiki/index.php?title=Paper:ICM09-passive-suckers)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/downloads/papers/ICM09_Passive%20suckers.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/wiki/Paper_ICM09-passive-suckers.html)
 </details>
 
 <details markdown="block">
@@ -1416,8 +1416,8 @@ Así, en un primer momento se planteó la posibilidad de usar ARM, sin embargo, 
 * **Evento**: 9th International Conference on Climbing and Walking Robots. CLAWAR 2006
 * **Fecha**:  13/Sep/2006 
 * **Lugar**:  Royal Military Academy. Brussels
-* [Transparencias (PDF)](http://www.iearobotics.com/personal/juan/publicaciones/art14/download/clawar-2006-hypercube.pdf)
-* [Más información](http://www.iearobotics.com/personal/juan/conferencias/conf25/index.html)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/personal/juan/publicaciones/art14/download/clawar-2006-hypercube.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf25/index.html)
 </details>
 
 <details markdown="block">
@@ -1426,9 +1426,10 @@ Así, en un primer momento se planteó la posibilidad de usar ARM, sin embargo, 
 * **Evento**: 8th International Conference on Climbing and Walking Robots, CLAWAR 2005
 * **Fecha**:  14/Sep/2005 
 * **Lugar**: London South Bank University
-* [Transparencias (PDF)](London South Bank University)
-* [Más información](http://www.iearobotics.com/personal/juan/conferencias/conf19/index.html)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/personal/juan/publicaciones/art12/download/pres-muticube-clawar.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf19/index.html)
 </details>
+
 
 <details markdown="block">
 <summary>(2004) "Locomotion of a Modular Worm-like Robot using a FPGA-based embedded MicroBlaze Soft-processor". 7th International Conference on Climbing and Walking Robots, CLAWAR 2004. CSIC. Madrid
@@ -1436,8 +1437,8 @@ Así, en un primer momento se planteó la posibilidad de usar ARM, sin embargo, 
 * **Evento**: 7th International Conference on Climbing and Walking Robots, CLAWAR 2004
 * **Fecha**:  22/Sep/2004 
 * **Lugar**: Instituto de automática industrial, CSIC
-* [Transparencias (PDF)](http://www.iearobotics.com/personal/juan/publicaciones/art8/cube-clawar04.pdf)
-* [Más información](http://www.iearobotics.com/personal/juan/conferencias/conf9/index.html)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/personal/juan/publicaciones/art8/cube-clawar04.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf9/index.html)
 </details>
 
 <details markdown="block">
@@ -1446,8 +1447,8 @@ Así, en un primer momento se planteó la posibilidad de usar ARM, sin embargo, 
 * **Evento**: VI Congreso de Hispalinux
 * **Fecha**:  Septiembre/2003 
 * **Lugar**: Universidad Rey Juan Carlos I
-* [Transparencias (PDF)](http://www.iearobotics.com/personal/juan/publicaciones/art4/pres-hardware-libre.pdf)
-* [Más información](http://www.iearobotics.com/personal/juan/publicaciones/art4/index.html)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/personal/juan/publicaciones/art4/pres-hardware-libre.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/personal/juan/publicaciones/art4/index.html)
 </details>
 
 <details markdown="block">
@@ -1456,8 +1457,8 @@ Así, en un primer momento se planteó la posibilidad de usar ARM, sin embargo, 
 * **Evento**: III Jornadas sobre Computación Reconfigurable y Aplicaciones, JCRA03
 * **Fecha**:  10/Septiembre/2003 
 * **Lugar**: Escuela Politécnica Superior. UAM
-* [Transparencias (PDF)](http://www.iearobotics.com/personal/juan/publicaciones/art2/cube-jcra-pres.pdf)
-* [Más información](http://www.iearobotics.com/personal/juan/publicaciones/art2/index.html)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/personal/juan/publicaciones/art2/cube-jcra-pres.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/personal/juan/publicaciones/art2/index.html)
 </details>
 
 # Talleres
@@ -1590,7 +1591,8 @@ Así, en un primer momento se planteó la posibilidad de usar ARM, sin embargo, 
 * **Fecha**:  02/Julio/2013 
 * **Lugar**: ETSIT. Universidad de Malaga
 * **Duración**: 6
-* [Mas información](http://www.iearobotics.com/wiki/index.php?title=2013-07-02:Let%27s_build_a_modular_snake_robot)
+* [Mas información](https://obijuan.github.io/iearobotics-site/wiki/2013-07-02_Let's_build_a_modular_snake_robot.html)
+* [Transparencias](https://obijuan.github.io/iearobotics-site/downloads/2013-07-02-modular-robot-malaga/2013-07-01-Modular-snake-robots-Malaga.pdf)
 </details>
 
 <details markdown="block">
@@ -1599,7 +1601,7 @@ Así, en un primer momento se planteó la posibilidad de usar ARM, sin embargo, 
 * **Fecha**:  22/Marzo/2013 
 * **Lugar**: ControlMad
 * **Duración**: 20h
-* [Mas información](http://www.iearobotics.com/wiki/index.php?title=2013-03-22:Taller_Prusa_i2)
+* [Mas información](https://obijuan.github.io/iearobotics-site/wiki/2013-03-22_Taller_Prusa_i2.html)
 </details>
 
 <details markdown="block">
@@ -1608,7 +1610,7 @@ Así, en un primer momento se planteó la posibilidad de usar ARM, sin embargo, 
 * **Fecha**: 17/Nov/2012
 * **Lugar**:  OSHWDEM-2012, Coruña
 * **Duración**: 1h
-* [Mas información](http://www.iearobotics.com/wiki/index.php?title=2012-11-17:Taller_Openscad:OSHWDEM)
+* [Mas información](https://obijuan.github.io/iearobotics-site/wiki/2012-11-17_Taller_Openscad_OSHWDEM.html)
 </details>
 
 <details markdown="block">
@@ -1617,7 +1619,8 @@ Así, en un primer momento se planteó la posibilidad de usar ARM, sin embargo, 
 * **Fecha**: 10/Nov/2011
 * **Lugar**: Escuela Politécnica Superior. Campus de Leganés. UC3M
 * **Duración**: 15h
-* [Mas información]( Diseño e Impresión de Piezas 3D con herramientas Open Source. Seminarios dentro del máster de robótica de la UC3M )
+* [Mas información](https://obijuan.github.io/iearobotics-site/wiki/Dise%C3%B1o_e_Impresi%C3%B3n_de_Piezas_3D_con_herramientas_Open_Source._UC3M-2011.html)
+
 </details>
 
 <details markdown="block">
@@ -1626,7 +1629,7 @@ Así, en un primer momento se planteó la posibilidad de usar ARM, sin embargo, 
 * **Fecha**:  05/March/2011 
 * **Lugar**: National Robotics & Intelligent Systems Center. King Abdulaziz City for Science and Technology (KACST). Riyadh, Saudi Arabia 
 * **Duración**: 30h
-* [Mas información](http://www.iearobotics.com/wiki/index.php?title=Training_on_modular_robots:_Saudi-arabia_March-5th-2011)
+* [Mas información](https://obijuan.github.io/iearobotics-site/wiki/Training_on_modular_robots_Saudi-arabia_March-5th-2011.html)
 </details>
 
 <details markdown="block">
@@ -1635,7 +1638,8 @@ Así, en un primer momento se planteó la posibilidad de usar ARM, sin embargo, 
 * **Fecha**: 22/Julio/2010 
 * **Lugar**: Universidad Carlos III 
 * **Duración**: 2h
-* [Mas información](http://www.iearobotics.com/wiki/index.php?title=Campus_cient%C3%ADfico_2010:Taller_de_robots_modulares)
+* [Mas información](https://obijuan.github.io/iearobotics-site/wiki/Campus_científico_2010_Taller_de_robots_modulares.html)
+* [Transparencias](https://obijuan.github.io/iearobotics-site/downloads/2010-07-22-campus-cientifico/2010-07-22-Jugando-con-Robots-modulares-Robotics-lab.pdf)
 </details>
 
 <details markdown="block">
@@ -1644,7 +1648,7 @@ Así, en un primer momento se planteó la posibilidad de usar ARM, sin embargo, 
 * **Fecha**:  29/Junio/2010 
 * **Lugar**: Escuela Politécnica Superior. UAM
 * **Duración**: 10h
-* [Mas información](http://www.iearobotics.com/wiki/index.php?title=IV_Jornadas_de_Iniciaci%C3%B3n_a_la_Universidad)
+* [Mas información](https://obijuan.github.io/iearobotics-site/wiki/IV_Jornadas_de_Iniciación_a_la_Universidad.html)
 </details>
 
 <details markdown="block">
@@ -1654,7 +1658,7 @@ Así, en un primer momento se planteó la posibilidad de usar ARM, sin embargo, 
 * **Fecha**:  10/Feb/2009 
 * **Lugar**: Escuela Politécnica Superior. UAM
 * **Duración**: 10h
-* [Mas información](http://www.iearobotics.com/wiki/index.php?title=VI_Taller_de_Rob%C3%B3tica_UAM_2010)
+* [Mas información](https://obijuan.github.io/iearobotics-site/wiki/VI_Taller_de_Robótica_UAM_2010.html)
 </details>
 
 <details markdown="block">
@@ -1663,7 +1667,7 @@ Así, en un primer momento se planteó la posibilidad de usar ARM, sin embargo, 
 * **Fecha**:  27/Julio/2009 
 * **Lugar**: Escuela Politécnica Superior. UAM
 * **Duración**: 10h
-* [Mas información](http://www.iearobotics.com/wiki/index.php?title=V_Taller_de_Rob%C3%B3tica_UAM_2009)
+* [Mas información](https://obijuan.github.io/iearobotics-site/wiki/V_Taller_de_Robótica_UAM_2009.html)
 </details>
 
 <details markdown="block">
@@ -1671,7 +1675,7 @@ Así, en un primer momento se planteó la posibilidad de usar ARM, sin embargo, 
 </summary>
 * **Fecha**:  01/Jun/2009 
 * **Duración**: 10h
-* [Mas información](http://www.iearobotics.com/wiki/index.php?title=Programaci%C3%B3n_del_PIC16_en_C)
+* [Mas información](https://obijuan.github.io/iearobotics-site/wiki/Programación_del_PIC16_en_C.html)
 </details>
 
 <details markdown="block">
@@ -1680,7 +1684,7 @@ Así, en un primer momento se planteó la posibilidad de usar ARM, sin embargo, 
 * **Fecha**: 01/Jul/2008 
 * **Lugar**: Escuela Plitécnica Superior. UAM
 * **Duración**: 10h
-* [Mas información](http://www.iearobotics.com/wiki/index.php?title=Taller_Rob%C3%B3tica_UAM_2008)
+* [Mas información](https://obijuan.github.io/iearobotics-site/wiki/Taller_Robótica_UAM_2008.html)
 </details>
 
 <details markdown="block">
@@ -1689,7 +1693,7 @@ Así, en un primer momento se planteó la posibilidad de usar ARM, sin embargo, 
 * **Fecha**:  2/Jul/2007 
 * **Lugar**: Escuela Plitécnica Superior. UAM
 * **Duración**: 10h
-* [Mas información](http://www.iearobotics.com/talleres/generico-v14/index.html)
+* [Mas información](https://obijuan.github.io/iearobotics-site/talleres/generico-v14/index.html)
 </details>
 
 <details markdown="block">
@@ -1697,9 +1701,9 @@ Así, en un primer momento se planteó la posibilidad de usar ARM, sin embargo, 
 </summary>
 * **Organiza**: 
 * **Fecha**:  12/Feb/2007 
-* **Lugar**: Escuela Plitécnica Superior. UAM
+* **Lugar**: Escuela Politécnica Superior. UAM
 * **Duración**: 10h
-* [Mas información](http://www.iearobotics.com/talleres/uam-feb-2007/index.html)
+* [Mas información](https://obijuan.github.io/iearobotics-site/talleres/uam-feb-2007/index.html)
 </details>
 
 <details markdown="block">
@@ -1709,7 +1713,7 @@ Así, en un primer momento se planteó la posibilidad de usar ARM, sin embargo, 
 * **Fecha**:  25/Jul/2006 
 * **Lugar**: Valencia
 * **Duración**: 10h
-* [Mas información](http://www.iearobotics.com/talleres/generico-v13/index.html)
+* [Mas información](https://obijuan.github.io/iearobotics-site/talleres/generico-v13/index.html)
 </details>
 
 <details markdown="block">
@@ -1719,7 +1723,7 @@ Así, en un primer momento se planteó la posibilidad de usar ARM, sin embargo, 
 * **Fecha**:  14/feb/2006 
 * **Lugar**: Escuela Politécnica superior. UAM
 * **Duración**: 10h
-* [Mas información](http://www.iearobotics.com/talleres/uam-2006/index.html)
+* [Mas información](https://obijuan.github.io/iearobotics-site/talleres/uam-2006/index.html)
 </details>
 
 <details markdown="block">
@@ -1728,7 +1732,7 @@ Así, en un primer momento se planteó la posibilidad de usar ARM, sin embargo, 
 * **Fecha**:  9/nov/2005 
 * **Lugar**: Escuela Superior de Ingeniería. UCA
 * **Duración**: 10h
-* [Mas información](http://www.iearobotics.com/talleres/uca-2005/index.html)
+* [Mas información](https://obijuan.github.io/iearobotics-site/talleres/uca-2005/index.html)
 </details>
 
 <details markdown="block">
@@ -1738,7 +1742,7 @@ Así, en un primer momento se planteó la posibilidad de usar ARM, sin embargo, 
 * **Fecha**:   26/Jul/2005 
 * **Lugar**: Valencia
 * **Duración**: 10h
-* [Mas información](http://www.iearobotics.com/talleres/campusbot-2005/index.html)
+* [Mas información](https://obijuan.github.io/iearobotics-site/talleres/campusbot-2005/index.html)
 </details>
 
 <details markdown="block">
@@ -1747,7 +1751,7 @@ Así, en un primer momento se planteó la posibilidad de usar ARM, sin embargo, 
 * **Fecha**:  Nov/2003 
 * **Lugar**: UAX
 * **Duración**: 10h
-* [Mas información](http://www.iearobotics.com/concursos/uax-2003/uax.html)
+* [Mas información](https://obijuan.github.io/iearobotics-site/concursos/uax-2003/uax.html)
 </details>
 
 <details markdown="block">
@@ -1798,6 +1802,7 @@ Así, en un primer momento se planteó la posibilidad de usar ARM, sin embargo, 
 * **Fecha**:  Julio/1997 
 * **Lugar**: ETSI Telecomucacion. UPM
 * **Duración**: 10h
+* [Más información](https://obijuan.github.io/iearobotics-site/wiki/I_Taller_de_Microb%C3%B3tica_ETSIT_Teleco_UPM_1997.html)
 </details>
 
 
