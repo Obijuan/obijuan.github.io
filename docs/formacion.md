@@ -29,7 +29,7 @@ layout: default
 * Departamento: Ingeniería Informática
 * Programa de doctorado en Ingeniería Informática y Telecomunicación
 * **Mención Europea**. Para lograr esta mención tuve que hacer una **estancia de 3 meses** en Hamburgo (Alemania) y defender la tesis en Inglés
-* Tesis: [Robótica Modular y Locomoción: Aplicación a Robots Ápodos](http://www.iearobotics.com/wiki/index.php?title=Juan_Gonzalez:Tesis)
+* Tesis: [Robótica Modular y Locomoción: Aplicación a Robots Ápodos](https://obijuan.github.io/iearobotics-site/wiki/Juan_Gonzalez_Tesis.html)
 * Calificación: **Sobresaliente cum laude**
 </details>
 
@@ -42,20 +42,20 @@ layout: default
 * Duración: 2 años
 * Primera fase del doctorado: Periodo de docencia e investigación. Se consigue la acreditación de la **suficiencia invcestigadora** tras la defensa del TEA (Trabajo de estudios avanzados)
 * Periodo de docencia: Asignaturas cursadas y trabajos realizados:
-  * **Codiseño hardware-software de sistemas avanzados**: [ PROYECTO LABOBOT: Control de servos a traves de una FPGA ](http://www.iearobotics.com/personal/juan/doctorado/labobot/labobot.html)  
-  * **Diseño de sistemas reconfigurables de alta velocidad**: [ TARJETA JPS-XPC84: Entrenadora para FPGA ](http://www.iearobotics.com/personal/juan/doctorado/jps-xpc84/jps-xpc84.html)
-  * **Estudio independiente tutelado en Ingeniería Informática**: [Principales Líneas de Investigación en robots ápodos](http://www.iearobotics.com/personal/juan/doctorado/Robots_apodos/estudio_apodos.html)  
-  * **Nuevas tegnologías para las comunicaciones**: [Servicio SMS: un enfoque práctico](http://www.iearobotics.com/personal/juan/doctorado/sms/sms.html)  
+  * **Codiseño hardware-software de sistemas avanzados**: [ PROYECTO LABOBOT: Control de servos a traves de una FPGA ](https://obijuan.github.io/iearobotics-site/personal/juan/doctorado/labobot/labobot.html)  
+  * **Diseño de sistemas reconfigurables de alta velocidad**: [ TARJETA JPS-XPC84: Entrenadora para FPGA ](https://obijuan.github.io/iearobotics-site/personal/juan/doctorado/jps-xpc84/jps-xpc84.html)
+  * **Estudio independiente tutelado en Ingeniería Informática**: [Principales Líneas de Investigación en robots ápodos](https://obijuan.github.io/iearobotics-site/personal/juan/doctorado/Robots_apodos/estudio_apodos.html)  
+  * **Nuevas tegnologías para las comunicaciones**: [Servicio SMS: un enfoque práctico](https://obijuan.github.io/iearobotics-site/personal/juan/doctorado/sms/sms.html)  
   * **Seminarios en Ingeniería Informática**
-* Trabajo de iniciación a la investigación: [Diseño de robots ápodos](http://www.iearobotics.com/personal/juan/doctorado/tea/tea.html)
-* [Más información de mi doctorado](http://www.iearobotics.com/personal/juan/doctorado/doctorado.html)
+* Trabajo de iniciación a la investigación: [Diseño de robots ápodos](https://obijuan.github.io/iearobotics-site/personal/juan/doctorado/tea/tea.html)
+* [Más información de mi doctorado](https://obijuan.github.io/iearobotics-site/personal/juan/doctorado/doctorado.html)
 </details>
 
 <details markdown="block">
 <summary>(2001-Jun) Ingeniero de Telecomunicación. UPM</summary>
 * Centro: [Escuela Técnica Superior de Ingenieros de Telecomunicación](https://www.etsit.upm.es/) (ETSIT) de la Universidad Politécnica de Madrid (UPM)
 * Titulación de **6 años**
-* Proyecto final de carrera: [Diseño y Construcción de un robot articulado que emula modelos animales: Aplicación a un gusano](http://www.iearobotics.com/personal/juan/proyectos/cube-2.0/cube.html)  
+* Proyecto final de carrera: [Diseño y Construcción de un robot articulado que emula modelos animales: Aplicación a un gusano](https://obijuan.github.io/iearobotics-site/personal/juan/proyectos/cube-2.0/cube.html)  
 </details>
 
 # Cursos

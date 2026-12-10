@@ -421,65 +421,65 @@ storage devices for logging </summary>
 
 <details markdown="block">
   <summary>(2010) Desarrollo de Robots modulares de tipo serpiente para búsqueda y rescate en entornos urbanos</summary>
-* Juan González-Gómez, Javier González-Quijano, Houxiang Zhang, Mohamed Abderrahim ["Desarrollo de Robots modulares de tipo serpiente para búsqueda y rescate en entornos urbanos"](http://www.iearobotics.com/wiki/index.php?title=Paper:2010-RoboCity-8-workshop-robots-exteriores). Capítulo de Libro (20), Centro de Automática y Robótica CSIC-UPM, ISBN: 978-84-614-5558-4, pp. 335-353.
+* Juan González-Gómez, Javier González-Quijano, Houxiang Zhang, Mohamed Abderrahim ["Desarrollo de Robots modulares de tipo serpiente para búsqueda y rescate en entornos urbanos"](https://obijuan.github.io/iearobotics-site/wiki/Paper_2010-RoboCity-8-workshop-robots-exteriores.html). Capítulo de Libro (20), Centro de Automática y Robótica CSIC-UPM, ISBN: 978-84-614-5558-4, pp. 335-353.
 </details>
 
 
 <details markdown="block">
   <summary>(2005) Evaluación de un Algoritmo de Locomoción de Robots Ápodos en Diferentes Procesadores Embebidos en FPGA</summary>
-* J. Gonzalez-Gomez, I. Gonzalez, FJ. Gomez-Arribas y E. Boemo. ["Evaluación de un Algoritmo de Locomoción de Robots Ápodos en Diferentes Procesadores Embebidos en FPGA"](http://www.iearobotics.com/personal/juan/publicaciones/art11/index.html). V Jornadas de Computacion Reconfigurable y Aplicaciones. JCRA 2005. Dentro del Primer Congreso Espanol de Informatica, CEDI 2005. Granada, Septiembre 2005. pp. 109-116
+* J. Gonzalez-Gomez, I. Gonzalez, FJ. Gomez-Arribas y E. Boemo. ["Evaluación de un Algoritmo de Locomoción de Robots Ápodos en Diferentes Procesadores Embebidos en FPGA"](https://obijuan.github.io/iearobotics-site/personal/juan/publicaciones/art11/index.html). V Jornadas de Computacion Reconfigurable y Aplicaciones. JCRA 2005. Dentro del Primer Congreso Espanol de Informatica, CEDI 2005. Granada, Septiembre 2005. pp. 109-116
 </details>
 
 
 <details markdown="block">
 <summary>(2005) Proyecto Chronojump: Sistema de Medida y Gestión de la Capacidad de Salto usando Software y Hardware Libres</summary>
-* De Blas Foix, X, Gonzalez-Gomez, J, [Proyecto Chronojump: Sistema de Medida y Gestión de la Capacidad de Salto usando Software y Hardware Libres](https://dialnet.unirioja.es/servlet/articulo?codigo=3778468), [URL2](http://www.iearobotics.com/personal/juan/publicaciones/art10/index.html) , I Congreso de Tecnologías de Software Libre, CTSL 2005, Factultad de Informática, A Coruña. Julio 2005
+* De Blas Foix, X, Gonzalez-Gomez, J, [Proyecto Chronojump: Sistema de Medida y Gestión de la Capacidad de Salto usando Software y Hardware Libres](https://dialnet.unirioja.es/servlet/articulo?codigo=3778468), [URL2](https://obijuan.github.io/iearobotics-site/personal/juan/publicaciones/art10/index.html) , I Congreso de Tecnologías de Software Libre, CTSL 2005, Factultad de Informática, A Coruña. Julio 2005
 </details>
 
 
 <details markdown="block">
 <summary>(2005) Hardware libre: la Tarjeta Skypic, una Entrenadora para Microcontroladores PIC</summary>
-* González-Gómez, J y Andres Prieto-Moreno Torres.,[Hardware libre: la Tarjeta Skypic, una Entrenadora para Microcontroladores PIC](https://dialnet.unirioja.es/servlet/articulo?codigo=3775911), [URL2](http://www.iearobotics.com/personal/juan/publicaciones/art9/index.html), I Congreso de Tecnologías de Software Libre, CTSL 2005, Factultad de Informática, A Coruña. Julio 2005.
+* González-Gómez, J y Andres Prieto-Moreno Torres.,[Hardware libre: la Tarjeta Skypic, una Entrenadora para Microcontroladores PIC](https://dialnet.unirioja.es/servlet/articulo?codigo=3775911), [URL2](https://obijuan.github.io/iearobotics-site/personal/juan/publicaciones/art9/index.html), I Congreso de Tecnologías de Software Libre, CTSL 2005, Factultad de Informática, A Coruña. Julio 2005.
 </details>
 
 <details markdown="block">
 <summary>(2004) Locomoción de un Robot Ápodo Modular con el Procesador MicroBlaze</summary>
-* González-Gómez, J, Aguayo E. y Boemo E.,[Locomoción de un Robot Ápodo Modular con el Procesador MicroBlaze](http://www.iearobotics.com/personal/juan/publicaciones/art7/index.html), IV Jornadas sobre Computación Reconfigurable y Aplicaciones, JCRA04, Escuela Técnica Superior de Ingenierías. Universidad Autónoma de Barcelona, Septiembre 2004.
+* González-Gómez, J, Aguayo E. y Boemo E.,[Locomoción de un Robot Ápodo Modular con el Procesador MicroBlaze](https://obijuan.github.io/iearobotics-site/personal/juan/publicaciones/art7/index.html), IV Jornadas sobre Computación Reconfigurable y Aplicaciones, JCRA04, Escuela Técnica Superior de Ingenierías. Universidad Autónoma de Barcelona, Septiembre 2004.
 </details>
 
 
 <details markdown="block">
 <summary>(2004) Simulación de Diseños VHDL con Software Libre: La Herramienta GHDL</summary>
-* González-Gómez, J, [Simulación de Diseños VHDL con Software Libre: La Herramienta GHDL](http://www.iearobotics.com/personal/juan/publicaciones/art6/index.html), IV Jornadas sobre Computación Reconfigurable y Aplicaciones, JCRA04, Escuela Técnica Superior de Ingenierías. Universidad Autónoma de Barcelona, Septiembre 2004.
+* González-Gómez, J, [Simulación de Diseños VHDL con Software Libre: La Herramienta GHDL](https://obijuan.github.io/iearobotics-site/personal/juan/publicaciones/art6/index.html), IV Jornadas sobre Computación Reconfigurable y Aplicaciones, JCRA04, Escuela Técnica Superior de Ingenierías. Universidad Autónoma de Barcelona, Septiembre 2004.
 </details>
 
 
 <details markdown="block">
 <summary>(2004) Herramientas hardware y software para el desarrollo de aplicaciones con Microcontroladores PIC bajo plataformas GNU/Linux</summary>
-* Juan González, Andrés Prieto-Moreno, [Herramientas hardware y software para el desarrollo de aplicaciones con Microcontroladores PIC bajo plataformas GNU/Linux](http://www.iearobotics.com/personal/juan/publicaciones/art5/index.html), III Jornadas de Software Libre, Universidad Pontificia de Salamanca en Madrid. Mayo 2004.
+* Juan González, Andrés Prieto-Moreno, [Herramientas hardware y software para el desarrollo de aplicaciones con Microcontroladores PIC bajo plataformas GNU/Linux](https://obijuan.github.io/iearobotics-site/personal/juan/publicaciones/art5/index.html), III Jornadas de Software Libre, Universidad Pontificia de Salamanca en Madrid. Mayo 2004.
 </details>
 
 
 <details markdown="block">
 <summary>(2003) Hardware libre: clasificación y desarrollo de hardware reconfigurable en entornos GNU/Linux</summary>
-* Ivan González, Juan González, Francisco Gómez-Arribas, [Hardware libre: clasificación y desarrollo de hardware reconfigurable en entornos GNU/Linux](http://www.iearobotics.com/personal/juan/publicaciones/art4/index.html), VI Congreso de Hispalinux, Universidad Rey Juan Carlos I, Septiembre 2003.
+* Ivan González, Juan González, Francisco Gómez-Arribas, [Hardware libre: clasificación y desarrollo de hardware reconfigurable en entornos GNU/Linux](https://obijuan.github.io/iearobotics-site/personal/juan/publicaciones/art4/index.html), VI Congreso de Hispalinux, Universidad Rey Juan Carlos I, Septiembre 2003.
 </details>
 
 <details markdown="block">
 <summary>(2003) Laboratorio Web para Prototipado y Verificación de Sistemas Hardware/Software</summary>
-* FJ. Gómez-Arribas, I. González I, J. González y J. Martínez, [Laboratorio Web para Prototipado y Verificación de Sistemas Hardware/Software](http://www.iearobotics.com/personal/juan/publicaciones/art3/index.html). III Jornadas sobre Computación Reconfigurable y Aplicaciones, JCRA03, Escuela Politécnica Superior, Universidad Autónoma de Madrid, Septiembre 2003.
+* FJ. Gómez-Arribas, I. González I, J. González y J. Martínez, [Laboratorio Web para Prototipado y Verificación de Sistemas Hardware/Software](https://obijuan.github.io/iearobotics-site/personal/juan/publicaciones/art3/index.html). III Jornadas sobre Computación Reconfigurable y Aplicaciones, JCRA03, Escuela Politécnica Superior, Universidad Autónoma de Madrid, Septiembre 2003.
 </details>
 
 
 <details markdown="block">
 <summary>(2003) Alternativas Hardware para la Locomoción de un Robot Ápodo</summary>
-* J. González, I. González, E. Boemo, [Alternativas Hardware para la Locomoción de un Robot Ápodo](http://www.iearobotics.com/personal/juan/publicaciones/art2/index.html), III Jornadas sobre Computación Reconfigurable y Aplicaciones, JCRA03, Escuela Politécnica Superior, Universidad Autónoma de Madrid, Septiembre 2003.
+* J. González, I. González, E. Boemo, [Alternativas Hardware para la Locomoción de un Robot Ápodo](https://obijuan.github.io/iearobotics-site/personal/juan/publicaciones/art2/index.html), III Jornadas sobre Computación Reconfigurable y Aplicaciones, JCRA03, Escuela Politécnica Superior, Universidad Autónoma de Madrid, Septiembre 2003.
 </details>
 
 
 <details markdown="block">
 <summary>(2003) Tarjeta entrenadora para FPGA, basada en hardware abierto</summary>
-* J. González, P. Haya, S. Lopez-Buedo y E. Boemo. ["Tarjeta entrenadora para FPGA, basada en hardware abierto"](http://www.iearobotics.com/personal/juan/publicaciones/art1/index.html). Seminario Hispabot 2003, Alcalá de Henares, Madrid, Mayo 2003.
+* J. González, P. Haya, S. Lopez-Buedo y E. Boemo. ["Tarjeta entrenadora para FPGA, basada en hardware abierto"](https://obijuan.github.io/iearobotics-site/personal/juan/publicaciones/art1/index.html). Seminario Hispabot 2003, Alcalá de Henares, Madrid, Mayo 2003.
 </details>
 
 
