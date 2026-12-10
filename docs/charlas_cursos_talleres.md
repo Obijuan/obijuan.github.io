@@ -714,8 +714,8 @@ MediaLab Prado (Más información)
 * **Evento**: OSHWCon: Convención de Open Source Hardware, Electrónica y Robótica
 * **Fecha**: 24/Sep/2011 
 * **Lugar**:  Centro de formación Padre Piquer. Madrid
-* [Transparencias (PDF)](http://www.iearobotics.com/downloads/2011-09-24-OSHWCon/2011-09-24-OSHWcon-Robots-libres-imprimibles.pdf)
-* [Más información](http://www.iearobotics.com/wiki/index.php?title=2011-09-24:OSHWCon:Robots_Libres_e_imprimibles)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/downloads/2011-09-24-OSHWCon/2011-09-24-OSHWcon-Robots-libres-imprimibles.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/wiki/2011-09-24_OSHWCon_Robots_Libres_e_imprimibles.html)
 </details>
 
 <details markdown="block">
@@ -723,8 +723,8 @@ MediaLab Prado (Más información)
 </summary>
 * **Fecha**: 08/March/2011 
 * **Lugar**: National Robotics & Intelligent Systems Center. King Abdulaziz City for Science and Technology (KACST). Riyadh, Saudi Arabia 
-* [Transparencias (PDF)](http://www.iearobotics.com/downloads/2011-03-05-Training-modular-snake-robots/2011-03-08-Modular-snake-robots.pdf)
-* [Más información](http://www.iearobotics.com/wiki/index.php?title=2011-03-08:Saudi_Arabia:_Modular_Snake_Robots)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/downloads/2011-03-05-Training-modular-snake-robots/2011-03-08-Modular-snake-robots.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/wiki/2011-03-08_Saudi_Arabia_Modular_Snake_Robots.html)
 </details>
 
 <details markdown="block">
@@ -732,8 +732,8 @@ MediaLab Prado (Más información)
 </summary> 
 * **Fecha**: 08/March/2011 
 * **Lugar**: National Robotics & Intelligent Systems Center. King Abdulaziz City for Science and Technology (KACST). Riyadh, Saudi Arabia 
-* [Transparencias (PDF)](http://www.iearobotics.com/downloads/2011-03-05-Training-modular-snake-robots/RoboticsLab-research.pdf)
-* [Más información](http://www.iearobotics.com/wiki/index.php?title=2011-03-08:Saudi_Arabia:_The_state_of_the_art_research_at_Robotics_Lab)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/downloads/2011-03-05-Training-modular-snake-robots/RoboticsLab-research.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/wiki/2011-03-08_Saudi_Arabia_The_state_of_the_art_research_at_Robotics_Lab.html)
 </details>
 
 <details markdown="block">
@@ -742,8 +742,8 @@ MediaLab Prado (Más información)
 * **Evento**: I Jornadas de Robótica y Automática.
 * **Fecha**:  29/Octubre/2010 
 * **Lugar**: ETS Ingenieros Industriales Ciudad Real. UCLM
-* [Transparencias (PDF)](http://www.iearobotics.com/downloads/2010-10-29-Robots-modulares-UCLM/2010-10-29-Robots-modulares-UCLM.pdf)
-* [Más información](http://www.iearobotics.com/wiki/index.php?title=2010-10-29:ETSII-UCLM:_Robots_%C3%A1podos_modulares)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/downloads/2010-10-29-Robots-modulares-UCLM/2010-10-29-Robots-modulares-UCLM.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/wiki/2010-10-29_ETSII-UCLM_Robots_%C3%A1podos_modulares.html)
 </details>
 
 <details markdown="block">
@@ -752,8 +752,8 @@ MediaLab Prado (Más información)
 * **Evento**: Seminario para el Robotics Lab de la UC3M
 * **Fecha**:  05/Julio/2010 
 * **Lugar**: Robotics Lab. Campus de leganés. UC3M
-* [Transparencias (PDF)](http://www.iearobotics.com/downloads/2010-07-05-modular-robots-robotics-lab-uc3m/2010-07-05-Modular-robots-Robotics-lab-uc3m.pdf)
-* [Más información](http://www.iearobotics.com/wiki/index.php?title=2010-07-05:Robotics_Lab:_Locomoci%C3%B3n_de_Robots_%C3%A1podos_modulares)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/downloads/2010-07-05-modular-robots-robotics-lab-uc3m/2010-07-05-Modular-robots-Robotics-lab-uc3m.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/wiki/2010-07-05_Robotics_Lab_Locomoci%C3%B3n_de_Robots_%C3%A1podos_modulares.html)
 </details>
 
 <details markdown="block">
@@ -762,8 +762,8 @@ MediaLab Prado (Más información)
 * **Evento**: Máster de Robótica
 * **Fecha**:  17/Junio/2010 
 * **Lugar**: ETSI Telecomunicación. Universidad de Málaga.
-* [Transparencias (PDF)](http://www.iearobotics.com/downloads/2010-06-17-robots-modulares-malaga/2010-06-17-Robots-modulares-Universidad-Malaga.pdf)
-* [Más información](http://www.iearobotics.com/wiki/index.php?title=2010-06-17:Universidad_de_M%C3%A1laga:_Robots_%C3%A1podos_modulares)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/downloads/2010-06-17-robots-modulares-malaga/2010-06-17-Robots-modulares-Universidad-Malaga.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/wiki/2010-06-17_Universidad_de_M%C3%A1laga_Robots_%C3%A1podos_modulares.html)
 </details>
 
 <details markdown="block">
@@ -772,8 +772,8 @@ MediaLab Prado (Más información)
 * **Evento**: Semana de la Robótica. Hispabot-Alcabot.
 * **Fecha**:  14/Abril/2010 
 * **Lugar**: Escuela Politécnica. Universidad de Alcalá.
-* [Transparencias (PDF)](http://www.iearobotics.com/downloads/2010-04-14-robots-modulares-hispabot/2010-04-14-Robots-modulares-Hispabot.pdf)
-* [Más información](http://www.iearobotics.com/wiki/index.php?title=2010-04-14:Hispabot:Robots_%C3%A1podos_modulares)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/downloads/2010-04-14-robots-modulares-hispabot/2010-04-14-Robots-modulares-Hispabot.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/wiki/2010-04-14_Hispabot_Robots_ápodos_modulares.html)
 </details>
 
 <details markdown="block">
@@ -782,8 +782,8 @@ MediaLab Prado (Más información)
 * **Evento**: Jornadas para estudiantes de altas capacidades. 
 * **Fecha**:  10/Abril/2010 
 * **Lugar**: Escuela Politécnica Superior. Universidad Carlos III de Madrid.
-* [Transparencias (PDF)](http://www.iearobotics.com/downloads/2010-04-10-robots-modulares-uc3m/2010-04-10-Robots-modulares-Altas-capacidades-UC3M.pdf)
-* [Más información](http://www.iearobotics.com/wiki/index.php?title=2010-04-10:UC3M:Robots_Modulares)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/downloads/2010-04-10-robots-modulares-uc3m/2010-04-10-Robots-modulares-Altas-capacidades-UC3M.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/wiki/2010-04-10_UC3M_Robots_Modulares.html)
 </details>
 
 <details markdown="block">
@@ -792,8 +792,8 @@ MediaLab Prado (Más información)
 * **Evento**: Dorkbot Madrid (Dorkbot número 38)
 * **Fecha**:  27/Noviembre/2009 
 * **Lugar**: Sala OFF-LIMITS. Madrid
-* [Transparencias (PDF)](http://www.iearobotics.com/downloads/2009-11-27-dorkbot-madrid/2009-11-27-Robots-modulares-dorkbot-madrid.pdf)
-* [Más información](http://www.iearobotics.com/wiki/index.php?title=2009-11-27:Dorbot_Madrid:Robots_Modulares)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/downloads/2009-11-27-dorkbot-madrid/2009-11-27-Robots-modulares-dorkbot-madrid.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/wiki/2009-11-27_Dorbot_Madrid_Robots_Modulares.html)
 </details>
 
 <details markdown="block">
@@ -802,8 +802,8 @@ MediaLab Prado (Más información)
 * **Evento**: Cursos de Verano de la Universidad de Castilla la Mancha. Albacete.
 * **Fecha**:  15/Julio/2009 
 * **Lugar**: Escuela Politécnica Superior de Albacete. Universidad de Castilla-La Mancha. Albacete
-* [Transparencias (PDF)](http://www.iearobotics.com/downloads/2009-07-15-robotica-modular-albacete/2009-07-15-Robotica-modular-locomocion-uclm.pdf)
-* [Más información](http://www.iearobotics.com/wiki/index.php?title=2009-07-17:Albacete:Rob%C3%B3tica_Modular_y_Locomoci%C3%B3n)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/downloads/2009-07-15-robotica-modular-albacete/2009-07-15-Robotica-modular-locomocion-uclm.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/wiki/2009-07-17_Albacete_Rob%C3%B3tica_Modular_y_Locomoci%C3%B3n.html)
 </details>
 
 <details markdown="block">
@@ -812,8 +812,8 @@ MediaLab Prado (Más información)
 * **Evento**: Seminar for the students of the "Modular robotics course"
 * **Fecha**:  19/Junio/2009 
 * **Lugar**: Faculty of Mathematics, Informatics and Natural Science. University of Hamburg
-* [Transparencias (PDF)](http://www.iearobotics.com/downloads/slides/2009-06-19-Modular-robotics-open-seminar.pdf)
-* [Más información](http://www.iearobotics.com/wiki/index.php?title=2009-06-22:Hamburg:Introduction_to_the_locomotion_of_limbless_modular_robots)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/downloads/slides/2009-06-19-Modular-robotics-open-seminar.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/wiki/2009-06-22_Hamburg_Introduction_to_the_locomotion_of_limbless_modular_robots.html)
 </details>
 
 <details markdown="block">
@@ -821,8 +821,8 @@ MediaLab Prado (Más información)
 </summary>
 * **Fecha**:  16/Junio/2009 
 * **Lugar**:  Robotics Innovation Center. DFKI Bremen
-* [Transparencias (PDF)](http://www.iearobotics.com/downloads/slides/2009-06-16-Live_modular_robots.pdf)
-* [Más información](http://www.iearobotics.com/wiki/index.php?title=2009-06-16:Bremen:Live_modular_robots)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/downloads/slides/2009-06-16-Live_modular_robots.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/wiki/2009-06-16_Bremen_Live_modular_robots.html)
 </details>
 
 <details markdown="block">
@@ -832,8 +832,8 @@ MediaLab Prado (Más información)
 * **Organiza**: 
 * **Fecha**: 06/Mayo/2009 
 * **Lugar**: Universidad Reay Juan Carlos. Campus de Móstoles. Madrid
-* [Transparencias (PDF)](http://www.iearobotics.com/downloads/slides/Robotica_modular_urjc-2009.pdf)
-* [Más información](http://www.iearobotics.com/wiki/index.php?title=2009-05-06:URJC:Rob%C3%B3tica_Modular)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/downloads/slides/Robotica_modular_urjc-2009.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/wiki/2009-05-06_URJC_Rob%C3%B3tica_Modular.html)
 </details>
 
 <details markdown="block">
@@ -842,8 +842,8 @@ MediaLab Prado (Más información)
 * **Evento**: Madridbot 2009
 * **Fecha**:  25/Marzo/2009 
 * **Lugar**: IES Antonio Machado. Alcalá de Henares
-* [Transparencias (PDF)](http://www.iearobotics.com/wiki/images/d/d9/Robot-modulares-madribot-09.pdf)
-* [Más información](http://www.iearobotics.com/wiki/index.php?title=2009-03-25:MadridBotE:Demostraci%C3%B3n_de_Robots_Modulares)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/wiki/images/d/d9/Robot-modulares-madribot-09.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/wiki/2009-03-25_MadridBotE_Demostraci%C3%B3n_de_Robots_Modulares.html)
 </details>
 
 <details markdown="block">
@@ -852,8 +852,8 @@ MediaLab Prado (Más información)
 * **Evento**:  III Jornadas de robótica de ARDE
 * **Fecha**:  21/Marzo/2009 
 * **Lugar**: Uned. Madrid
-* [Transparencias (PDF)](http://www.iearobotics.com/wiki/images/2/24/Robotica_gusanil_arde_2009.pdf)
-* [Más información]([Uned. Madrid](http://www.iearobotics.com/wiki/index.php?title=2009-03-21:ARDE:Rob%C3%B3tica_Modular))
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/wiki/images/2/24/Robotica_gusanil_arde_2009.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/wiki/2009-03-21_ARDE_Rob%C3%B3tica_Modular.html)
 </details>
 
 <details markdown="block">
@@ -862,8 +862,8 @@ MediaLab Prado (Más información)
 * **Evento**: VIII Simposium Internacional de Computación. 
 * **Fecha**: 07/Nov/2008 
 * **Lugar**: Instituto Tecnológico Superior de Cajeme. CD. Obregón. Sonora. México
-* [Transparencias (PDF)](http://www.iearobotics.com/wiki/images/6/67/Robotica_modular_libre_itesca_2008.pdf)
-* [Más información](http://www.iearobotics.com/wiki/index.php?title=2008-11-07:ITESCA:Rob%C3%B3tica_Modular_Libre)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/wiki/images/6/67/Robotica_modular_libre_itesca_2008.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/wiki/2008-11-07_ITESCA_Rob%C3%B3tica_Modular_Libre.html)
 </details>
 
 <details markdown="block">
@@ -872,7 +872,7 @@ MediaLab Prado (Más información)
 * **Evento**: Cursos de verano (UAM)
 * **Fecha**:  13/Agosto/2008 
 * **Lugar**: Residencia la Cristalera, Miraflores de la Sierra. Madrid 
-* [Más información](http://www.iearobotics.com/wiki/index.php?title=2008-08-13:Miraflores:Demostraci%C3%B3n_de_la_locomoci%C3%B3n_de_robots_%C3%A1podos_modulares)
+* [Más información](https://obijuan.github.io/iearobotics-site/wiki/2008-08-13_Miraflores_Demostraci%C3%B3n_de_la_locomoci%C3%B3n_de_robots_%C3%A1podos_modulares.html)
 </details>
 
 <details markdown="block">
@@ -881,7 +881,7 @@ MediaLab Prado (Más información)
 * **Evento**: Curso de Verano "Non-linear Dynamics and Robots From Neuron to Cognition. San Lorenzo del Escorial
 * **Fecha**:  08/Agosto/2008 
 * **Lugar**: San Lorenzo del Escorial. Madrid.
-* [Más información](http://www.iearobotics.com/wiki/index.php?title=2008-08-08:El_Escorial:Demostraci%C3%B3n_de_la_locomoci%C3%B3n_de_robots_%C3%A1podos_modulares)
+* [Más información](https://obijuan.github.io/iearobotics-site/wiki/2008-08-08_El%20Escorial_Demostraci%C3%B3n_de_la_locomoci%C3%B3n_de_robots_%C3%A1podos_modulares.html)
 </details>
 
 <details markdown="block">
@@ -890,8 +890,8 @@ MediaLab Prado (Más información)
 * **Evento**: Programa para alumnos de altas capacidades de la comunidad de Madrid.
 * **Fecha**:  12/Abril/2008 
 * **Lugar**: Escuela Politécnica Superior. UAM. Madrid
-* [Transparencias (PDF)](http://www.iearobotics.com/downloads/2008-04-12-UAM-altas-capacidades/robotica-modular_UAM_2008.pdf)
-* [Más información](http://www.iearobotics.com/wiki/index.php?title=2008-04-12:UAM:Rob%C3%B3tica_Modular_y_Locomoci%C3%B3n)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/downloads/2008-04-12-UAM-altas-capacidades/robotica-modular_UAM_2008.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/wiki/2008-04-12_UAM_Rob%C3%B3tica_Modular_y_Locomoci%C3%B3n.html)
 </details>
 
 <details markdown="block">
@@ -900,8 +900,8 @@ MediaLab Prado (Más información)
 * **Evento**:  Nebrija Lan Party.
 * **Fecha**:  5/Mayo/2007 
 * **Lugar**:  Colegio Mayor Universitario Antonio de Nebrija (Macrid).
-* [Transparencias (PDF)](http://www.iearobotics.com/personal/juan/conferencias/conf34/download/Granja-Nebrija.pdf)
-* [Más información](http://www.iearobotics.com/personal/juan/conferencias/conf34/index.html)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf34/download/Granja-Nebrija.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf34/index.html)
 </details>
 
 <details markdown="block">
@@ -910,8 +910,8 @@ MediaLab Prado (Más información)
 * **Evento**: EbroPzrty
 * **Fecha**:  28/Abril/2007 
 * **Lugar**: Pabellón Multifuncional de Bayas. Miranda de Ebro (Burgos)
-* [Transparencias (PDF)]()
-* [Más información](http://www.iearobotics.com/personal/juan/conferencias/conf33/index.html)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf33/download/Granja-Ebro_Party.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf33/index.html)
 </details>
 
 <details markdown="block">
@@ -920,8 +920,8 @@ MediaLab Prado (Más información)
 * **Evento**: iParty9.
 * **Fecha**:  15/Abril/2007 
 * **Lugar**: Universidad Jaume I (UJI), Castellón de la plana
-* [Transparencias (PDF)](http://www.iearobotics.com/personal/juan/conferencias/conf31/download/robotica-modular-libre-iparty9.pdf)
-* [Más información](http://www.iearobotics.com/personal/juan/conferencias/conf31/index.html
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf31/download/robotica-modular-libre-iparty9.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf31/index.html
 )
 </details>
 
@@ -931,8 +931,8 @@ MediaLab Prado (Más información)
 * **Evento**: Sicfima 2007
 * **Fecha**:  26/Mar/2007 
 * **Lugar**: Facultad de Informática. UPM
-* [Transparencias (PDF)](http://www.iearobotics.com/personal/juan/conferencias/conf30/download/robotica-modular-locomocion-sicfima.pdf)
-* [Más información](http://www.iearobotics.com/personal/juan/conferencias/conf30/index.html)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf30/download/robotica-modular-locomocion-sicfima.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf30/index.html)
 </details>
 
 <details markdown="block">
@@ -941,8 +941,8 @@ MediaLab Prado (Más información)
 * **Evento**: MadridBot
 * **Fecha**:  22/Mar/2007 
 * **Lugar**: I.E.S. Joan Miró. San Sebastián de los Reyes. Madrid
-* [Transparencias (PDF)](http://www.iearobotics.com/personal/juan/conferencias/conf29/download/robotica-modular-locomocion-madridbot.pdf)
-* [Más información](http://www.iearobotics.com/personal/juan/conferencias/conf29/index.html)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf29/download/robotica-modular-locomocion-madridbot.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf29/index.html)
 </details>
 
 <details markdown="block">
@@ -951,7 +951,7 @@ MediaLab Prado (Más información)
 * **Evento**: I Jornadas de ARDE
 * **Fecha**:  18/Mar/2007 
 * **Lugar**: Centro de arte contemporáneo de Málaga
-* [Más información](http://www.iearobotics.com/personal/juan/conferencias/conf28/index.html)
+* [Más información](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf28/index.html)
 </details>
 
 <details markdown="block">
@@ -960,8 +960,8 @@ MediaLab Prado (Más información)
 * **Evento**: Jornadas de Software Libre en la UAM
 * **Fecha**:  7/Mar/2007
 * **Lugar**: Escuela politécnica Superior. UAM
-* [Transparencias (PDF)](http://www.iearobotics.com/personal/juan/conferencias/conf27/download/hardware-libre-uam-mar-2007.pdf)
-* [Más información](http://www.iearobotics.com/personal/juan/conferencias/conf27/index.html)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf27/download/hardware-libre-uam-mar-2007.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf27/index.html)
 </details>
 
 <details markdown="block">
@@ -970,8 +970,8 @@ MediaLab Prado (Más información)
 * **Evento**: III Jornadas de robótica en la UCA
 * **Fecha**:  21/Nov/2006 
 * **Lugar**: Escuela Superior de Ingeniería de la Universidad de Cádiz
-* [Transparencias (PDF)](http://www.iearobotics.com/personal/juan/conferencias/conf26/download/robotica-modular-locomocion-JRUCA2006.pdf)
-* [Más información](http://www.iearobotics.com/personal/juan/conferencias/conf26/index.html)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf26/download/robotica-modular-locomocion-JRUCA2006.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf26/index.html)
 </details>
 
 <details markdown="block">
@@ -981,8 +981,8 @@ MediaLab Prado (Más información)
 * **Organiza**: 
 * **Fecha**:  8/Julio/2006 
 * **Lugar**:  Pabellón de ferias y congresos de Ciudad Real
-* [Transparencias (PDF)](http://www.iearobotics.com/personal/juan/conferencias/conf24/download/Granja-micro-robots.pdf)
-* [Más información](http://www.iearobotics.com/personal/juan/conferencias/conf24/index.html)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf24/download/Granja-micro-robots.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf24/index.html)
 </details>
 
 <details markdown="block">
@@ -991,8 +991,8 @@ MediaLab Prado (Más información)
 * **Evento**: Seminario para alumnos de la Facultad de Informática.
 * **Fecha**:  15/Mayo/2006 
 * **Lugar**: TAMS group. FB Informatik. Universidad de Hamburgo (Alemania) 
-* [Transparencias (PDF)](http://www.iearobotics.com/personal/juan/conferencias/conf23/download/modular-robotics-tams-may-2006.pdf)
-* [Más información](http://www.iearobotics.com/personal/juan/conferencias/conf23/index.html)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf23/download/modular-robotics-tams-may-2006.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf23/index.html)
 </details>
 
 <details markdown="block">
@@ -1001,8 +1001,8 @@ MediaLab Prado (Más información)
 * **Evento**: Seminario para investigadores del TAMS.
 * **Fecha**:  18/Abril/2006 
 * **Lugar**: TAMS group. FB Informatik. Universidad de Hamburgo (Alemania) 
-* [Transparencias (PDF)](http://www.iearobotics.com/personal/juan/conferencias/conf22/download/modular-robotics-tams-april-2006.pdf)
-* [Más información](http://www.iearobotics.com/personal/juan/conferencias/conf22/index.html)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf22/download/modular-robotics-tams-april-2006.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf22/index.html)
 </details>
 
 <details markdown="block">
@@ -1011,8 +1011,8 @@ MediaLab Prado (Más información)
 * **Evento**: Curso de doctorado de Robótica. URJC
 * **Fecha**:  19/Enero/2006 
 * **Lugar**: Salón de actos. Edificio departamental II. URJC
-* [Transparencias (PDF)](http://www.iearobotics.com/personal/juan/conferencias/conf21/download/robotica-modular-urjc-2006.pdf)
-* [Más información](http://www.iearobotics.com/personal/juan/conferencias/conf21/index.html)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf21/download/robotica-modular-urjc-2006.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf21/index.html)
 </details>
 
 <details markdown="block">
@@ -1021,7 +1021,7 @@ MediaLab Prado (Más información)
 * **Organiza**: Organizado por A.R.D.E. 
 * **Fecha**: 27/Nov/2005 
 * **Lugar**: IRC
-* [Más información](http://www.iearobotics.com/proyectos/charlas-irc/cube-begins/log-27-nov-2005.html)
+* [Más información](https://obijuan.github.io/iearobotics-site/proyectos/charlas-irc/cube-begins/log-27-nov-2005.html)
 </details>
 
 <details markdown="block">
@@ -1030,7 +1030,7 @@ MediaLab Prado (Más información)
 * **Evento**: Semana de la ciencia y la tecnología. II Jornadas de robótica en la UCA.
 * **Fecha**:  10/Nov/2005 
 * **Lugar**: Escuela Superior de Ingeniería de la Universidad de Cádiz
-* [Más información](http://www.iearobotics.com/personal/juan/conferencias/conf20/index.html)
+* [Más información](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf20/index.html)
 </details>
 
 <details markdown="block">
@@ -1039,7 +1039,7 @@ MediaLab Prado (Más información)
 * **Evento**:  Presentación de A.R.D.E.
 * **Fecha**:  02/Oct/2005 
 * **Lugar**:  Centro Joven de Alcorcón, Madrid.
-* [Más información](http://www.iearobotics.com/personal/juan/eventos/evento05/index.html)
+* [Más información](https://obijuan.github.io/iearobotics-site/personal/juan/eventos/evento05/index.html)
 </details>
 
 <details markdown="block">
@@ -1048,7 +1048,7 @@ MediaLab Prado (Más información)
 * **Evento**: Area de CambusBot. CampusParty
 * **Fecha**:  30/Julio/2005 
 * **Lugar**: Valencia
-* [Más información](http://www.iearobotics.com/personal/juan/conferencias/conf18/index.html)
+* [Más información](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf18/index.html)
 </details>
 
 <details markdown="block">
@@ -1057,8 +1057,8 @@ MediaLab Prado (Más información)
 * **Evento**: Área de CampusBot. CampusParty.
 * **Fecha**:  27/Julio/2005 
 * **Lugar**: Valencia
-* [Transparencias (PDF)](http://www.iearobotics.com/personal/juan/conferencias/conf17/download/CampusParty-cube-rev.pdf)
-* [Más información](http://www.iearobotics.com/personal/juan/conferencias/conf17/index.html)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf17/download/CampusParty-cube-rev.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf17/index.html)
 </details>
 
 <details markdown="block">
@@ -1067,7 +1067,7 @@ MediaLab Prado (Más información)
 * **Evento**: V Muestra de Microbótica.
 * **Fecha**:  30/Mayo/2005 
 * **Lugar**: Salón de Actos de la E.T.S.I. Telecomunicación y E.T.S.I. Informática de la Universidad de Málaga
-* [Más información](http://www.iearobotics.com/personal/juan/eventos/evento02/index.html)
+* [Más información](https://obijuan.github.io/iearobotics-site/personal/juan/eventos/evento02/index.html)
 </details>
 
 <details markdown="block">
@@ -1075,8 +1075,8 @@ MediaLab Prado (Más información)
 </summary>
 * **Fecha**:  9/Abril/2005 
 * **Lugar**: UPSAM
-* [Transparencias (PDF)]()
-* [Más información](http://www.iearobotics.com/personal/juan/conferencias/conf8/index.html)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf8/download/robotica-upsam-abr-05-sension1.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf8/index.html)
 </details>
 
 <details markdown="block">
@@ -1085,8 +1085,8 @@ MediaLab Prado (Más información)
 * **Evento**: Concurso de robótica Robolid05
 * **Fecha**:  7/Abril/2005 
 * **Lugar**: ETSII de Valladolid. UVa.
-* [Transparencias (PDF)](http://www.iearobotics.com/personal/juan/conferencias/conf7/download/robolid05-cube-rev.pdf)
-* [Más información](http://www.iearobotics.com/personal/juan/conferencias/conf7/index.html)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf7/download/robolid05-cube-rev.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf7/index.html)
 </details>
 
 <details markdown="block">
@@ -1095,8 +1095,8 @@ MediaLab Prado (Más información)
 * **Evento**: IV Jornadas de Software libre en la UPSAM
 * **Fecha**: 10/Marzo/2005
 * **Lugar**: UPSAM
-* [Transparencias (PDF)](http://www.iearobotics.com/personal/juan/conferencias/conf6/download/upsam-robotica-linux-cube.pdf)
-* [Más información](http://www.iearobotics.com/personal/juan/conferencias/conf6/index.html)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf6/download/upsam-robotica-linux-cube.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf6/index.html)
 </details>
 
 <details markdown="block">
@@ -1105,8 +1105,8 @@ MediaLab Prado (Más información)
 * **Evento**:  Jornadas de difusión de la innovación tecnológica
 * **Fecha**:  24/Enero/2005 
 * **Lugar**: Locales del CDTinternet.net. Edificio Santo Domingo de Madrid
-* [Transparencias (PDF)](http://www.iearobotics.com/personal/juan/conferencias/conf5/download/innovame.pdf)
-* [Más información](http://www.iearobotics.com/personal/juan/conferencias/conf5/index.html)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf5/download/innovame.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf5/index.html)
 </details>
 
 <details markdown="block">
@@ -1115,8 +1115,8 @@ MediaLab Prado (Más información)
 * **Evento**: IV Semana de la Ciencia en Madrid
 * **Fecha**:  24/Nov/2004 
 * **Lugar**: Universidad Pontificia de Salamanca en Madrid. UPSAM
-* [Transparencias (PDF)](http://www.iearobotics.com/personal/juan/conferencias/conf4/download/upsam-cube-rev.pdf)
-* [Más información](http://www.iearobotics.com/personal/juan/conferencias/conf4/index.html)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf4/download/upsam-cube-rev.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf4/index.html)
 </details>
 
 <details markdown="block">
@@ -1125,8 +1125,8 @@ MediaLab Prado (Más información)
 * **Evento**: IV Semana de la Ciencia en Madrid
 * **Fecha**:  22/Nov/2004 
 * **Lugar**: Universidad Pontificia de Salamanca en Madrid. UPSAM
-* [Transparencias (PDF)](http://www.iearobotics.com/personal/juan/conferencias/conf3/download/ruedas-upsam-nov-2004.pdf)
-* [Más información](http://www.iearobotics.com/personal/juan/conferencias/conf3/index.html)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf3/download/ruedas-upsam-nov-2004.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf3/index.html)
 </details>
 
 <details markdown="block">
@@ -1135,8 +1135,8 @@ MediaLab Prado (Más información)
 * **Evento**: IV Semana de la Ciencia en Madrid
 * **Fecha**:  17/Nov/2004 
 * **Lugar**: Universidad Pontificia de Salamanca en Madrid. UPSAM
-* [Transparencias (PDF)](http://www.iearobotics.com/personal/juan/conferencias/conf2/download/upsam-robots.pdf)
-* [Más información](http://www.iearobotics.com/personal/juan/conferencias/conf2/index.html)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf2/download/upsam-robots.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf2/index.html)
 </details>
 
 <details markdown="block">
@@ -1146,8 +1146,8 @@ MediaLab Prado (Más información)
 * **Organiza**: 
 * **Fecha**:  4/Nov/2004 
 * **Lugar**: Escuela Superior de Ingeniería de Cádiz. Universidad de Cádiz (UCA)
-* [Transparencias (PDF)](http://www.iearobotics.com/personal/juan/conferencias/conf1/download/uca-cube-rev.pdf)
-* [Más información](http://www.iearobotics.com/personal/juan/conferencias/conf1/index.html)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf1/download/uca-cube-rev.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf1/index.html)
 </details>
 
 <details markdown="block">
@@ -1156,8 +1156,8 @@ MediaLab Prado (Más información)
 * **Evento**: III Jornadas de Software Libre en la UPSAM. Madrid
 * **Fecha**:  07/Mayo/2004 
 * **Lugar**:  Universidad Pontificia de Salamanca en Madrid. UPSAM.
-* [Transparencias (PDF)](http://www.iearobotics.com/personal/juan/publicaciones/art5/pres-pic-linux.pdf)
-* [Más información](http://www.iearobotics.com/personal/juan/conferencias/conf12/index.html)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/personal/juan/publicaciones/art5/pres-pic-linux.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf12/index.html)
 </details>
 
 <details markdown="block">
@@ -1166,8 +1166,8 @@ MediaLab Prado (Más información)
 * **Evento**: III Jornadas de Software Libre en la UPSAM
 * **Fecha**:  07/Mayo/2004 
 * **Lugar**: UPSAM
-* [Transparencias (PDF)](http://www.iearobotics.com/personal/juan/conferencias/conf13/download/robotica.pdf)
-* [Más información](http://www.iearobotics.com/personal/juan/conferencias/conf13/index.html)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf13/download/robotica.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf13/index.html)
 </details>
 
 <details markdown="block">
@@ -1176,7 +1176,7 @@ MediaLab Prado (Más información)
 * **Evento**: III Jornadas de Software Libre en la UPSAM.
 * **Fecha**:  07/Mayo/2004 
 * **Lugar**: UPSAM
-* [Más información](http://www.iearobotics.com/personal/juan/conferencias/conf12/index.html#bitacora)
+* [Más información](https://obijuan.github.io/iearobotics-site/personal/juan/conferencias/conf12/index.html#bitacora)
 </details>
 
 <details markdown="block">
@@ -1185,8 +1185,8 @@ MediaLab Prado (Más información)
 * **Organiza**: Grupo Linups
 * **Fecha**:  26/Octubre/2003 
 * **Lugar**: Canal #linups, en el servidor irc.debian.org
-* [Transparencias (PDF)](http://www.iearobotics.com/proyectos/charlas-irc/pic-linux/download/log-26-oct-2003.pdf)
-* [Más información](http://www.iearobotics.com/proyectos/charlas-irc/pic-linux/log-26-oct-2003.html)
+* [Transparencias (PDF)](https://obijuan.github.io/iearobotics-site/proyectos/charlas-irc/pic-linux/download/log-26-oct-2003.pdf)
+* [Más información](https://obijuan.github.io/iearobotics-site/proyectos/charlas-irc/pic-linux/log-26-oct-2003.html)
 </details>
 
 <details markdown="block">
